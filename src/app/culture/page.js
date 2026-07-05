@@ -6,7 +6,7 @@ export default function CulturePage() {
 
       {/* HERO SECTION */}
 
-      <section className="relative h-[70vh]">
+      <section className="relative h-[55vh] sm:h-[65vh] lg:h-[70vh]">
 
         <img
           src="https://images.unsplash.com/photo-1524492412937-b28074a5d7da?q=80&w=2070&auto=format&fit=crop"
@@ -24,11 +24,11 @@ export default function CulturePage() {
               Culture of India
             </span>
 
-            <h1 className="text-6xl md:text-7xl font-black mt-6">
+           <h1 className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-black mt-6 leading-tight">
               Indian Culture
             </h1>
 
-            <p className="mt-8 text-xl text-gray-200 leading-9">
+            <p className="mt-6 text-base sm:text-lg lg:text-xl text-gray-200 leading-7 sm:leading-8 lg:leading-9">
               One of the world's oldest and most diverse civilizations,
               known for its rich traditions, religions, languages,
               architecture, festivals, philosophy, arts, and heritage.
@@ -42,13 +42,13 @@ export default function CulturePage() {
 
       {/* CONTENT */}
 
-      <section className="max-w-7xl mx-auto px-6 py-20">
+      <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 lg:py-20 overflow-hidden">
 
-        <div className="grid lg:grid-cols-[280px_1fr] gap-16">
+        <div className="grid grid-cols-1 lg:grid-cols-[280px_1fr] gap-10 lg:gap-16">
 
           {/* TABLE OF CONTENTS */}
 
-          <aside className="sticky top-28 self-start">
+          <aside className="hidden lg:block sticky top-28 self-start">
 
             <div className="border rounded-3xl p-8 bg-gray-50 sticky top-28 max-h-[85vh] overflow-y-auto">
 
